@@ -10,10 +10,6 @@ I am currently pursuing my Master's degree in Artificial Intelligence and Data A
 - **Libraries & Frameworks:** Pandas, NumPy, PyTorch, Scikit-learn, Hadoop, Spark
 - **Other Tools:** Jupyter, SQL, Docker
 
-### 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=maxfra01&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=maxfra01&layout=compact&theme=radical)
-
 ### 🌍 Where to Find Me
 - **[Linkedin](www.linkedin.com/in/massimo-francios)**
 - **[CV](https://maxfra01.github.io/cv/)**
