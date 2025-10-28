@@ -1,9 +1,9 @@
 
 ## 👋 Hi, I'm Massimo!
 
-🎓 **MSc Student in AI & Data Analytics** | 🧠 Passionate about Open Source | 📊 Data Enthusiast
+🎓 **MSc in AI & Data Analytics** | 💻 **Backend Developer** | 🧠 Passionate about Open Source | 📊 Data Enthusiast
 
-I am currently pursuing my Master's degree in Artificial Intelligence and Data Analytics. I am fascinated by the open-source community and love contributing to projects that push technology forward.
+I recently completed my Master's degree in Artificial Intelligence and Data Analytics and started my career as a Backend Developer. I am fascinated by the open-source community and love contributing to projects that push technology forward.
 
 ### 🛠️ Tech Stack
 - **Programming:** Python, C, Java, Bash
